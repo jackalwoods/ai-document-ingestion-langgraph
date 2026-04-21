@@ -1,0 +1,7 @@
+langchain
+langgraph
+chromadb
+pytesseract
+pillow
+pymupdf
+openai
